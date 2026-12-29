@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | Mi Página Personal</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg navbar-custom sticky-top">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="inicio.html">
+        <img src="images/Logo Marca corporativa Tarea semana 1-02.png" alt="Logo">
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+        <ul class="navbar-nav">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="aboutme.html">About me</a></li>
+          <li class="nav-item"><a class="nav-link" href="portfolio.html">Portfolio</a></li>
+          <li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li>
+          <li class="nav-item"><a class="nav-link active" href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- CONTENEDOR PRINCIPAL -->
+  <div class="container my-5">
+    <h1 class="text-center mb-5 fw-bold text-white">Let's Work together</h1>
+
+    <div class="row g-5">
+      <!-- INFO IZQUIERDA -->
+      <div class="col-lg-5">
+        <div class="p-4 rounded-4 text-white h-100 border border-secondary" style="background-color: rgba(255, 255, 255, 0.05);">
+          <h2 class="h3 mb-4" style="color: #00d2ff;">Contact Details</h2>
+          <p class="mb-4 text-light">Do you have an idea in mind or would you like to hire a professional service? Complete the form below, and I will be in touch shortly.</p>
+          
+          <div class="mb-3">
+            <strong>📧 Email:</strong>
+            <p class="text-white-50">domenicajael2@gmail.com</p>
+          </div>
+          <div class="mb-3">
+            <strong>📱 Phone:</strong>
+            <p class="text-white-50">+61 451 885 165</p>
+          </div>
+          <div>
+            <strong>📍 Location:</strong>
+            <p class="text-white-50">8 Woody Views Way, Robina, QLD, Australia<br><small>Design & Photography Services</small></p>
+          </div>
+        </div>
+      </div>
+
+      <!-- FORMULARIO DERECHA -->
+      <div class="col-lg-7">
+        <div class="p-4 p-md-5 rounded-4 shadow-sm border border-secondary text-white" style="background-color: rgba(255, 255, 255, 0.03);">
+          <form>
+            <div class="row g-3">
+              <div class="col-md-6">
+                <label class="form-label fw-bold">Name</label>
+                <input type="text" class="form-control bg-dark text-white border-secondary" placeholder="Tus nombres" required>
+              </div>
+              <div class="col-md-6">
+                <label class="form-label fw-bold">Last name</label>
+                <input type="text" class="form-control bg-dark text-white border-secondary" placeholder="Tus apellidos" required>
+              </div>
+              <div class="col-md-6">
+                <label class="form-label fw-bold">Email</label>
+                <input type="email" class="form-control bg-dark text-white border-secondary" placeholder="ejemplo@correo.com" required>
+              </div>
+              <div class="col-md-6">
+                <label class="form-label fw-bold">Phone number</label>
+                <input type="tel" class="form-control bg-dark text-white border-secondary" placeholder="+61..." required>
+              </div>
+              <div class="col-12">
+                <label class="form-label fw-bold">Services You'd Like to Hire</label>
+                <select class="form-select bg-dark text-white border-secondary" required>
+                  <option selected disabled value="">Select one...</option>
+                  <option>Graphic Design</option>
+                  <option>Photo Shoot</option>
+                  <option>Photo Editing & Retouching</option>
+                  <option>Advanced Photo Compositing</option>
+                  <option>3D Modelling & Rendering</option>
+                </select>
+              </div>
+              <div class="col-12">
+                <label class="form-label fw-bold">Project Details</label>
+                <textarea class="form-control bg-dark text-white border-secondary" rows="4" placeholder="Escribe aquí brevemente sobre tu proyecto..."></textarea>
+              </div>
+              <div class="col-12 mt-4">
+                <button type="submit" class="btn btn-info w-100 fw-bold py-2">Send</button>
+              </div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+
+    <!-- MAPA ACTUALIZADO (ROBINA, AUSTRALIA) -->
+    <div class="row mt-5">
+      <div class="col-12">
+        <h3 class="mb-4 text-center text-white">Location</h3>
+        <div class="rounded-4 overflow-hidden shadow-sm border border-secondary" style="height: 380px;">
+          <iframe 
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3519.825828453531!2d153.38289410000002!3d-28.089339300000004!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6b9110757b8fb6a5%3A0x6bfa32e3a1fcf118!2s8%20Woody%20Views%20Way%2C%20Robina%20QLD%204226!5e0!3m2!1ses!2sau!4v1710000000000!5m2!1ses!2sau" 
+            width="100%" 
+            height="100%" 
+            style="border:0;" 
+            allowfullscreen="" 
+            loading="lazy" 
+            referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+    <p class="m-0 text-center text-white py-3">© All rights reserved</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/bootstrap.bundle.min.js"></script>
+</body>
+</html>

@@ -1,0 +1,238 @@
+@import url('https://fonts.googleapis.com/css2?family=Asap:wght@600;700;800&family=Quicksand:wght@400;500;600;700&display=swap');
+
+:root {
+  --color-primary: #0353A4;
+  --color-dark: #011627;      /* Azul Marino Oscuro */
+  --color-light: #FDFFFC;     /* Blanco */
+  --color-accent: #28AFB0;    /* Turquesa */
+  --font-title: 'Asap', sans-serif;
+  --font-text: 'Quicksand', sans-serif;
+}
+
+/* 1. RESET Y FONDO GENERAL AZUL MARINO */
+html, body {
+  background-color: var(--color-dark) !important;
+  color: var(--color-light) !important;
+  font-family: var(--font-text);
+  margin: 0;
+  padding: 0;
+  width: 100%;
+}
+
+/* ELIMINAR CUALQUIER LOGO FANTASMA / PSEUDO-ELEMENTO DE FONDOS */
+*::before, *::after {
+  background-image: none !important;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-title);
+  font-weight: 700;
+  color: #ffffff !important;
+}
+
+/* 2. NAVBAR / HEADER */
+.navbar-custom {
+  background-color: #000d18 !important;
+  padding: 12px 25px;
+  border-bottom: 2px solid var(--color-accent);
+}
+
+.navbar-custom .navbar-brand img {
+  height: 50px !important;
+  width: auto !important;
+  max-width: 200px !important;
+  display: block;
+}
+
+.navbar-custom .navbar-nav .nav-link {
+  color: #ffffff !important;
+  font-family: var(--font-title);
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin-left: 15px;
+}
+
+.navbar-custom .nav-link:hover,
+.navbar-custom .nav-link.active {
+  color: var(--color-accent) !important;
+}
+
+.navbar-custom .navbar-toggler {
+  border: 1px solid var(--color-accent) !important;
+  padding: 6px 10px;
+}
+
+.navbar-custom .navbar-toggler-icon {
+  filter: invert(1);
+}
+
+/* 3. TARJETAS Y CONTENEDORES CON FONDO OSCURO Y CONTROL DE TAMAÑO */
+.category-card, 
+.bg-white, 
+article {
+  background-color: #001a2e !important;
+  color: #ffffff !important;
+  border: 1px solid rgba(40, 175, 176, 0.3) !important;
+  border-radius: 16px !important;
+  padding: 20px !important;
+  overflow: hidden !important;
+  height: 100%;
+}
+
+.category-card h3 {
+  color: var(--color-accent) !important;
+  font-size: 1.5rem;
+  margin-bottom: 15px;
+}
+
+.text-muted, p {
+  color: #e0e6ed !important;
+}
+
+/* CONTROL RÍGIDO DE IMÁGENES DENTRO DE LAS TARJETAS */
+.category-card img {
+  width: 100% !important;
+  max-width: 100% !important;
+  height: 220px !important;
+  object-fit: cover !important;
+  border-radius: 10px !important;
+  display: block;
+}
+
+.preview-grid {
+  display: grid !important;
+  grid-template-columns: 1fr 1fr !important;
+  gap: 10px !important;
+  margin-bottom: 15px !important;
+}
+
+.preview-grid img {
+  width: 100% !important;
+  height: 100px !important;
+  object-fit: cover !important;
+  border-radius: 8px !important;
+}
+
+.preview-grid img.img-large {
+  grid-column: span 2 !important;
+  height: 180px !important;
+}
+
+/* 4. CARROUSEL PERSONALIZADO */
+.carousel-item img {
+  height: 450px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+.carousel-caption {
+  background: rgba(1, 22, 39, 0.85);
+  border-radius: 10px;
+  padding: 15px;
+  border: 1px solid var(--color-accent);
+}
+
+/* 5. FOOTER */
+footer {
+  background-color: #000810;
+  color: #ffffff;
+  text-align: center;
+  padding: 20px;
+  margin-top: 50px;
+  border-top: 1px solid rgba(40, 175, 176, 0.2);
+}
+
+/* BOTONES */
+.btn-accent {
+  background-color: var(--color-accent);
+  color: #ffffff !important;
+  font-family: var(--font-title);
+  font-weight: 600;
+  border: none;
+  padding: 10px 25px;
+  border-radius: 25px;
+  text-decoration: none;
+  display: inline-block;
+}
+
+.btn-accent:hover {
+  background-color: var(--color-primary);
+}
+/* FONDO NEGRO CON BORDE TURQUESA Y MISMA ALTURA PARA TARJETAS */
+.category-card {
+  background-color: #050b11 !important;
+  border: 2px solid #28AFB0 !important;
+  border-radius: 18px !important;
+  padding: 22px !important;
+  display: flex !important;
+  flex-direction: column !important;
+  justify-content: space-between !important;
+  height: 100% !important;
+}
+
+/* NAVBAR VISIBLE Y ESTILIZADO */
+.navbar-custom {
+  background-color: #011627 !important;
+  border-bottom: 2px solid #28AFB0 !important;
+}
+
+.navbar-custom .nav-link {
+  color: #ffffff !important;
+  font-weight: 600;
+  margin-left: 15px;
+}
+
+.navbar-custom .nav-link:hover,
+.navbar-custom .nav-link.active {
+  color: #28AFB0 !important;
+}
+
+.navbar-custom .navbar-brand img {
+  height: 45px !important;
+  width: auto;
+}
+/* FORZAR MENÚ SIEMPRE VISIBLE EN EL NAVBAR */
+.navbar-custom .navbar-collapse {
+  display: flex !important;
+  flex-basis: auto !important;
+}
+
+.navbar-custom .navbar-nav {
+  display: flex !important;
+  flex-direction: row !important;
+  margin-bottom: 0 !important;
+}
+
+.navbar-custom .navbar-toggler {
+  display: none !important;
+}
+
+.navbar-custom .nav-link {
+  color: #ffffff !important;
+  font-family: var(--font-title);
+  font-size: 0.95rem !important;
+  font-weight: 600;
+  text-transform: uppercase;
+  margin-left: 15px !important;
+  white-space: nowrap !important;
+}
+.carousel-item {
+  height: 480px;            
+  background-color: #0b1d28; 
+}
+
+.carousel-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;      /* Muestra la imagen COMPLETA automáticamente sin recortar nada */
+  object-position: center;  /* La centra perfectamente */
+}
+blockquote {
+  background-color: rgba(255, 255, 255, 0.05); /* Un fondo oscuro casi transparente */
+  border-left: 4px solid #00d2ff;               /* Una línia de acento bonita a la izquierda */
+  color: #ffffff !important;                     /* Texto blanco bien legible */
+  padding: 15px 20px;
+  margin: 25px 0;
+  border-radius: 0 8px 8px 0;
+  font-style: italic;
+}

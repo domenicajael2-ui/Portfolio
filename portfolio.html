@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio | Mi Página Personal</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAVBAR / HEADER -->
+  <nav class="navbar navbar-expand-lg navbar-custom sticky-top">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="inicio.html">
+        <img src="images/Logo Marca corporativa Tarea semana 1-02.png" alt="Logo">
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+        <ul class="navbar-nav">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="aboutme.html">About me</a></li>
+          <li class="nav-item"><a class="nav-link active" href="portfolio.html">Portfolio</a></li>
+          <li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- CONTENEDOR PRINCIPAL -->
+  <div class="container my-5">
+    
+    <h1 class="text-center mb-5 fw-bold text-white">Galleries and Proyects</h1>
+
+    <!-- CARRUSEL 1: DISEÑO GRÁFICO (3 FOTOS ÚNICAS) -->
+    <div id="diseno" class="mb-5">
+      <h2 class="h3 mb-3 text-white">1. Graphic Design</h2>
+      <div id="carouselDiseno" class="carousel slide shadow" data-bs-ride="true">
+        <div class="carousel-inner rounded-3">
+          <div class="carousel-item active">
+            <img src="images/Carrusel-Semana-7-Domenica-López.jpg" class="d-block w-100" alt="Diseño 1">
+            <div class="carousel-caption">
+              <h5>Branding & Visual Identity</h5>
+              <p>Corporate Identity Design and Brand Guidelines.</p>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <img src="images/Día intercacional de Nelson Mandela.jpg" class="d-block w-100" alt="Diseño 2">
+            <div class="carousel-caption">
+              <h5>Editorial Design</h5>
+              <p>Editorial Layout & Illustration</p>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <img src="images/Día Internacional de conservación del Ecosistema de Manglares.jpg" class="d-block w-100" alt="Diseño 3">
+            <div class="carousel-caption">
+              <h5>Digital Advertising</h5>
+              <p>Social Media Graphics</p>
+            </div>
+          </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#carouselDiseno" data-bs-slide="prev">
+          <span class="carousel-control-prev-icon"></span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carouselDiseno" data-bs-slide="next">
+          <span class="carousel-control-next-icon"></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- CARRUSEL 2: FOTOGRAFÍA (3 FOTOS ÚNICAS) -->
+    <div id="fotografia" class="mb-5">
+      <h2 class="h3 mb-3 text-white">2. Photography</h2>
+      <div id="carouselFoto" class="carousel slide shadow" data-bs-ride="true">
+        <div class="carousel-inner rounded-3">
+          <div class="carousel-item active">
+            <img src="images/_DSC5339.jpg" class="d-block w-100" alt="Foto 1">
+            <div class="carousel-caption">
+              <h5>Lifestyle and moments</h5>
+              <p>Architectural & Lifestyle Photography.</p>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <img src="images/_DSC3721.jpg" class="d-block w-100" alt="Foto 2">
+            <div class="carousel-caption">
+              <h5>Portraits</h5>
+              <p>Natural Light & Outdoor Portraiture.</p>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <img src="images/Igelsia Basicila 2.jpg" class="d-block w-100" alt="Foto 3">
+            <div class="carousel-caption">
+              <h5>Landscape Photography</h5>
+              <p>Composition & Natural Lighting.</p>
+            </div>
+          </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#carouselFoto" data-bs-slide="prev">
+          <span class="carousel-control-prev-icon"></span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carouselFoto" data-bs-slide="next">
+          <span class="carousel-control-next-icon"></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- CARRUSEL 3: FOTOMONTAJE (3 FOTOS ÚNICAS) -->
+    <div id="fotomontaje" class="mb-5">
+      <h2 class="h3 mb-3 text-white">3. Photomontage</h2>
+      <div id="carouselFotomontaje" class="carousel slide shadow" data-bs-ride="true">
+        <div class="carousel-inner rounded-3">
+          <div class="carousel-item active">
+            <img src="images/LópezDomenica_Tarea-Semana-5.jpg" class="d-block w-100" alt="Fotomontaje 1">
+            <div class="carousel-caption">
+              <h5>Advertising Composition</h5>
+              <p>Compositing & Advanced Retouching.</p>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <img src="images/Workshop II.png" class="d-block w-100" alt="Fotomontaje 2">
+            <div class="carousel-caption">
+              <h5>Surrealism</h5>
+              <p>Photo Manipulation & Digital Relighting.</p>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <img src="images/Workshop I.png" class="d-block w-100" alt="Fotomontaje 3">
+            <div class="carousel-caption">
+              <h5>Cinematic Poster</h5>
+              <p>Layered Editing & Color Grading.</p>
+            </div>
+          </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#carouselFotomontaje" data-bs-slide="prev">
+          <span class="carousel-control-prev-icon"></span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carouselFotomontaje" data-bs-slide="next">
+          <span class="carousel-control-next-icon"></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- CARRUSEL 4: ARTE 3D (3 FOTOS ÚNICAS) -->
+    <div id="arte3d" class="mb-5">
+      <h2 class="h3 mb-3 text-white">4. Arte 3D</h2>
+      <div id="carouselArte3D" class="carousel slide shadow" data-bs-ride="true">
+        <div class="carousel-inner rounded-3">
+          <div class="carousel-item active">
+            <img src="images/Vista Frontal A detalle.jpg" class="d-block w-100" alt="3D 1">
+            <div class="carousel-caption">
+              <h5>3D Concept Modeling</h5>
+              <p>Surreal Rendering & Lighting.</p>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <img src="images/Taller 2 Semana 6.jpg" class="d-block w-100" alt="3D 2">
+            <div class="carousel-caption">
+              <h5>Surface Shading & Texturing</h5>
+              <p>Material Authoring & UV Unwrapping.</p>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <img src="images/Taller 2 Semana 3.jpg" class="d-block w-100" alt="3D 3">
+            <div class="carousel-caption">
+              <h5>Architectural Visualization</h5>
+              <p>High-Res Virtual Environments.</p>
+            </div>
+          </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#carouselArte3D" data-bs-slide="prev">
+          <span class="carousel-control-prev-icon"></span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carouselArte3D" data-bs-slide="next">
+          <span class="carousel-control-next-icon"></span>
+        </button>
+      </div>
+    </div>
+
+  </div> <!-- Fin del container -->
+
+  <!-- FOOTER -->
+  <footer>
+    <p class="m-0">© All rights reserved</p>
+  </footer>
+
+<!-- ARCHIVO JS PARA QUE EL CARRUSEL FUNCIONE -->
+  <script src="bootstrap-5.3.8-dist/bootstrap-5.3.8-dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
